@@ -8,19 +8,19 @@ fields before building. Norwegian files still work unchanged.
 KEYS = {
     # book
     "title": "tittel", "subtitle": "undertittel", "author": "forfatter", "language": "språk",
-    "style": "stil", "font_pt": "skrift_pt", "uppercase": "store_bokstaver", "box_color": "boks_farge",
+    "style": "stil", "font_pt": "skrift_pt", "tail_reach": "hale_rekk", "tail_max_mm": "hale_maks_mm", "uppercase": "store_bokstaver", "box_color": "boks_farge",
     "page_numbers": "sidetall", "characters": "figurer", "cover": "omslag", "pages": "sider",
-    "print_style": "stilfilter", "screen_mm": "raster_mm", "paper": "papir",
+    "print_style": "stilfilter", "screen_mm": "raster_mm", "paper": "papir", "direction": "retning",
     # characters
     "name": "navn", "reference": "referanse", "traits": "kjennetegn",
     # cover
-    "title_position": "tittel_plass", "title_color": "tittel_farge",
+    "title_position": "tittel_plass", "title_color": "tittel_farge", "title_size": "tittel_str", "subtitle_size": "undertittel_str",
     # pages, rows, panels
-    "rows": "rader", "panels": "paneler", "layout": "oppsett", "image": "bilde", "width": "bredde",
+    "rows": "rader", "panels": "paneler", "layout": "oppsett", "image": "bilde", "background": "bakgrunn", "count": "telles", "image_height_mm": "bilde_hoyde", "width": "bredde",
     "focus": "fokus", "border": "kant", "darken": "mork", "lock_focus": "fokus_fast",
     "overlay": "overlegg", "soft": "myk", "text": "tekst",
     # text items
-    "w": "b", "tail": "hale", "size": "str", "color": "farge", "max_w": "maxb",
+    "w": "b", "tail": "hale", "tail_polygon": "hale_polygon", "size": "str", "color": "farge", "max_w": "maxb",
 }
 
 TYPES = {
@@ -41,7 +41,7 @@ LAYOUTS = {
     "six-grid": "seksrute", "strips": "striper", "splash": "splash", "half-page-three": "halvside-tre",
     "column-three": "soyle-tre", "diagonal": "diagonal", "inset": "innfelt", "break-the-frame": "bryter-rammen",
     "zoom-steps": "zoom-trapp", "bleed-frameless": "utfallende-rammelos", "round": "rund",
-    "nine-grid": "ni-rute", "three-columns": "tre-soyler", "montage": "montasje", "pause-panel": "pause-rute",
+    "nine-grid": "ni-rute", "three-columns": "tre-soyler", "montage": "montasje", "splash-inset": "splash-innfelt", "pause-panel": "pause-rute",
     "tilted": "skjevt",
     "spread-panorama": "oppslag-panorama", "spread-mirrored": "oppslag-speilet", "spread-splash": "oppslag-splash",
     "spread-diagonal": "oppslag-diagonal", "spread-release": "oppslag-utlosning", "spread-midfield": "oppslag-midtfelt",

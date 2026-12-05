@@ -29,6 +29,7 @@ OPPSETT_INFO = {
     "ni-rute": "3 × 3. Tett takt, nedtelling, avhør.",
     "tre-soyler": "Tre høye søyler + bred bunn. Samtidighet (4 ruter).",
     "montasje": "Utfallende bakgrunn + fire skjeve småbilder (5 ruter).",
+    "splash-innfelt": "Utfallende helside + ett innfelt bilde nede til høyre (2 ruter): avsløring + reaksjon.",
     "pause-rute": "Bred + stor + liten taus rute + bred (4 ruter).",
     "skjevt": "Hele rutenettet heller −4°. Uro, panikk (4 ruter).",
     "oppslag-panorama": "Panorama over begge sider + fire ruter under (5 ruter).",
@@ -124,6 +125,9 @@ def hent(navn, W, H, M, G, u=0.0):
     if navn == "tre-soyler":
         sh = .75 * IH
         return [_R(x, Y0, w, sh) for (x, w) in c3] + [_R(X0, Y0 + sh + G, IW, IH - sh - G)]
+    if navn == "splash-innfelt":
+        x, y, w, h = 92 / 170 * W, 186 / 260 * H, 64 / 170 * W, 48 / 260 * H
+        return [_R(-u, -u, W + 2 * u, H + 2 * u, kant=False), _R(x, y, w, h, rot=-3, rc=(x + w / 2, y + h / 2), hvit=2.0)]
     if navn == "montasje":
         ut = [_R(-u, -u, W + 2 * u, H + 2 * u, kant=False)]
         for (x, y, w, h, r) in [(16, 18, 62, 48, -6), (92, 54, 62, 50, 5), (18, 150, 58, 52, 4), (90, 188, 64, 54, -5)]:

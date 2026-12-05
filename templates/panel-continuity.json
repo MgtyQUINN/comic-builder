@@ -1,0 +1,37 @@
+{
+  "panel_id": "",
+  "status": "not_ready",
+  "source_references": [],
+  "scene_and_story_time": "",
+  "world_axes": "",
+  "room_model_and_camera_render": "",
+  "camera_setup": "",
+  "approved_base_image": "",
+  "fixed_furniture_and_props": [],
+  "camera": {"position": "", "view_direction": ""},
+  "characters": [
+    {
+      "name": "",
+      "physical_seat_or_position": "",
+      "body_facing": "",
+      "projected_image_position": "",
+      "clothing_shoes_and_shirt_tuck": "",
+      "hands": [
+        {
+          "anatomical_side": "right_or_left",
+          "shoulder_to_hand_chain": "",
+          "visible_surface": "palm_back_edge_or_occluded",
+          "rotation_and_projected_thumb_side": "",
+          "finger_order_and_joint_design": "",
+          "contact_or_held_prop": "",
+          "ring_hand_finger_and_story_phase": "",
+          "visual_check": "not_checked"
+        }
+      ]
+    }
+  ],
+  "speakers_and_balloon_positions": [],
+  "prompt_with_explicit_relevant_constraints": "",
+  "checks_against_model_refs_and_adjacent_panels": [],
+  "unresolved_deviations": []
+}

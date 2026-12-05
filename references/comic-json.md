@@ -32,6 +32,7 @@ Norwegian names (`sider`, `paneler`, `tekst` …) also work, see `scripts/comic_
 | `font_pt` | by format (us 8) | balloon lettering size |
 | `uppercase` | `true` | comic-style capitals; `false` for mixed case |
 | `box_color` | yellow (white in b/w) | caption box background; per box `color` |
+| `tail_max_mm` | off | longest tail in mm on the page; use `8` (see `fixed-set.md`). Does not shorten a `tail_polygon` |
 | `paper` | white (newsprint with four-color) | page colour |
 | `page_numbers` | `true` | small number at the foot of each page |
 | `cover.title_position` | `top` | `top` or `bottom` |
@@ -125,6 +126,8 @@ left-hand (even) page; the builder warns otherwise. Read `page-rhythm.md` before
 - `border: false`: no frame. `darken`: 0–1, darker image (three panels with rising `darken` = a fade-out).
 - `overlay`: a cut-out PNG drawn over the frame, in % of the panel (may go outside):
   `{"image": "characters/mara-cutout.png", "x": 40, "y": -35, "w": 55}`.
+  The height follows the image, so the figure is never cropped. Use an empty background (figure removed)
+  as `image`, and clip the cut-out at the frame line on the sides that should not break out.
 - No `image` → a grey placeholder with the id and the start of the prompt.
 
 ## Lettering in the panel
@@ -146,3 +149,6 @@ the text is placed automatically at the top in reading order (fine for a sketch,
 `*word*` = emphasis, `\n` = line break, `size` overrides the font size for one text.
 Off-panel speech: put `tail` on the panel edge (e.g. `[100, 50]`). Point tails at the chin or
 mouth, never the middle of the face. The first speaker stands on the left.
+
+**Exact tail:** `"tail_polygon": [[47, 13], [51, 13], [52.5, 31]]` – two base points on the balloon's
+lower edge and the tip, in % of the panel. Overrides `tail`. Use it when the speaker stands far from the balloon.

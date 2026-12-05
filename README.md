@@ -79,3 +79,13 @@ people's characters, logos or panels.
 Use it, change it and share it – also commercially – as long as you credit
 "comic-builder by Südow" with a link to this repository. The fonts keep their own
 SIL Open Font License (see `fonts/`). The example images in `docs/` are © Südow, all rights reserved. Comics you make with the skill are yours. See `NOTICE` for the credit line.
+
+## Fixed set first
+
+Before any panel is drawn, each location is built once in 3D with fixed seats and a few camera
+setups; one approved base image per setup is then reused. See [references/fixed-set.md](references/fixed-set.md)
+(Blender is free).
+
+## Binding continuity
+
+Templates, approved 3D models and locked references govern planning, every image and every edit, not just export. Read [the continuity contract](references/continuity-contract.md) before production and record each panel with [the continuity template](templates/panel-continuity.json). The renderer does not automatically validate visual anatomy or geometry.

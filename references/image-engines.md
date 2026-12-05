@@ -15,7 +15,7 @@ The builder does not care where an image comes from. Every panel just needs a fi
    repeat the character's traits in every prompt ("satchel over his RIGHT shoulder").
 4. **Same look on every page.** Paste the agreed `style` sentence unchanged into every prompt, and
    do not switch engines in the middle of a chapter. The `print_style` filter evens out what is left.
-5. **Room for balloons.** Ask for it: "leave calm empty space in the upper third for dialogue".
+5. **Room for balloons.** Give balloons room with **real drawn surroundings** above the heads: `generous headroom, the ceiling and upper wall with shelves and lamps visible above the characters`. **Never** ask for a reserved zone ("reserve the top 30 %", "empty / negative / quiet space", "heads entirely below") – the model paints a flat, single-colour band and cuts the heads off.
 6. **Resolution.** For print, the longest side should be at least ~2000 px (300 dpi on a
    146 mm wide panel needs ~1700 px). Upscale small images (e.g. Upscayl, free) before printing.
 7. **Save the prompt** next to the image (`prompts/p03-2.txt`) so a panel can be remade.
@@ -44,7 +44,7 @@ Save them in `characters/<name>.jpg` and list them in comic.json under `characte
 
 ```
 [Shot], [@Name + key traits] [action], [place, time of day, light].
-[Composition: where people stand, where the empty space for balloons is].
+[Composition: where people stand – including those already lying or sitting in the scene – and which real surroundings show above the heads].
 [The style sentence].
 No text, no letters, no numbers, no speech bubbles, no captions, no logos, no panel borders.
 ```

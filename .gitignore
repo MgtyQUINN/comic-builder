@@ -7,3 +7,4 @@ __pycache__/
 .faces-bin
 pages-png*/
 *.html
+*.before-*.py

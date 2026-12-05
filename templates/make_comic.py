@@ -285,6 +285,7 @@ def main():
     comic = {
         "title": TITLE, "subtitle": SUBTITLE, "author": AUTHOR, "language": LANGUAGE, "format": FORMAT,
         "style": style, "print_style": print_style, "uppercase": True, "page_numbers": True,
+        "tail_max_mm": 8,  # short tails: balloons go next to the speaker (references/fixed-set.md)
         "characters": [{"name": n, "traits": t, **({"reference": f"characters/{n.lower()}.jpg"}
                         if (HERE / "characters" / f"{n.lower()}.jpg").exists() else {})}
                        for n, t in CHARACTERS.items()],
