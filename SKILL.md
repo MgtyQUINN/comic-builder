@@ -130,8 +130,10 @@ Write the traits in `characters` and repeat what is easy to get wrong in every p
 Read and follow [references/fixed-set.md](references/fixed-set.md). **No panel is drawn before this
 is done**, also in short comics and in new editions of an old one.
 
-1. Build each location once in 3D (copy `templates/fixed_set.py` to `<folder>/set/`, or use another
-   3D tool): identical walls, table, chairs, screens and props in the whole book.
+1. Build each location once in 3D (copy `templates/fixed_set.py` or the sand3d variant
+   `templates/fixed_set_sand3d.py` to `<folder>/set/`, or use another 3D tool): identical walls,
+   table, chairs, screens and props in the whole book. If sand3d is installed, prefer the sand3d
+   variant: shorter code, openings with `cut()`, objects turned with `rz=`.
 2. Give every character a fixed seat or spot. People sit still while they talk; they move only when
    the story needs it.
 3. Choose a few camera setups per scene and map every panel to one of them. Render, make the sheet
@@ -249,6 +251,7 @@ translation and layout programs. For print: page count divisible by 4, see `refe
 | `scripts/pdf_to_png.swift` | PDF → page001.png … on macOS (used by `--png`) |
 | `scripts/set_sheet.py` | 3D renders → labelled sheet of camera setups for approval |
 | `templates/fixed_set.py` | Blender script: one room, fixed seats, named camera setups (section 6) |
+| `templates/fixed_set_sand3d.py` | the same room, seats and setups written with sand3d (`pip install sand3d`, Python 3.13/3.11; no Blender app needed) |
 | `scripts/flipbook.py` | page PNGs → one self-contained flip-book HTML |
 | `templates/make_comic.py` | comic script as a generator, with all looks from `styles.md` |
 | `fonts/` | Comic Neue (lettering) and Bangers (sound effects, titles), both SIL OFL – free, also commercially |

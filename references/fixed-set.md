@@ -11,8 +11,14 @@ this. Geometry and reused pictures do.
 
 - One model per location, made once: walls, windows, doors, shelves, table, chairs, screens and
   every prop that is seen more than once. Same objects, same size, same place in the whole book.
-- Use `templates/fixed_set.py` (Blender, free, runs headless) or another 3D tool you have.
-  Simple blocks and mannequins are enough; the model fixes geometry, not style.
+- Use `templates/fixed_set.py` (Blender, free, runs headless), `templates/fixed_set_sand3d.py`
+  (the same room written with [sand3d](https://github.com/Sandflow-ai/sand3d), shorter and easier
+  for an AI to write) or another 3D tool you have. Simple blocks and mannequins are enough; the
+  model fixes geometry, not style.
+- The sand3d variant needs no Blender app, only Python 3.13 (or 3.11) and `pip install sand3d`
+  (bpy comes with it). Walls get windows and doors with `cut()`, repeated parts are placed with
+  `at(part, on=[frames])`, and chairs and figures are built facing east and turned with `rz=`, so
+  there is no corner arithmetic. Cameras and rendering are plain bpy in both templates.
 
 ## 2. Give everyone a fixed place
 
@@ -31,7 +37,8 @@ this. Geometry and reused pictures do.
 - Make a table that maps **every panel** to one setup.
 
 ```bash
-blender -b -P "<folder>/set/fixed_set.py"
+blender -b -P "<folder>/set/fixed_set.py"                      # Blender template
+<sand3d-env>/bin/python "<folder>/set/fixed_set_sand3d.py"     # or the sand3d template
 <skill>/.venv/bin/python <skill>/scripts/set_sheet.py "<folder>/set/render"
 ```
 

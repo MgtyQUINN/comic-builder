@@ -84,7 +84,8 @@ SIL Open Font License (see `fonts/`). The example images in `docs/` are © Südo
 
 Before any panel is drawn, each location is built once in 3D with fixed seats and a few camera
 setups; one approved base image per setup is then reused. See [references/fixed-set.md](references/fixed-set.md)
-(Blender is free).
+(Blender is free; a [sand3d](https://github.com/Sandflow-ai/sand3d) variant of the template,
+`templates/fixed_set_sand3d.py`, does the same in shorter code).
 
 ## Binding continuity
 
